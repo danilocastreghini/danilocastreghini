@@ -1,19 +1,12 @@
 # Olá, eu sou o Marcos Danilo 👋
 
-**Engenheiro de Dados Sênior**, com mais de 9 anos de experiência em empresas multinacionais. Minha ferramenta principal é o **Talend**: desenvolvo pipelines de ETL e CDC sobre Sybase, Oracle, SQL Server e PostgreSQL, levando dados de ambientes on-premise para a nuvem. Também administro ambientes **Azure** e **Databricks**, com arquitetura Medallion (Bronze, Silver e Gold) e governança com **Unity Catalog**.
+**Engenheiro de Dados Sênior**, com mais de 9 anos de experiência em empresas multinacionais. Desenvolvo pipelines de ETL e CDC sobre Sybase, Oracle, SQL Server e PostgreSQL, levando dados de ambientes on-premise para a nuvem, e administro ambientes **Azure** e **Databricks**, com arquitetura Medallion (Bronze, Silver e Gold) e governança com **Unity Catalog**.
 
 - 🏢 Especialista em Integração e Engenharia de Dados na **Sysvision Internacional**
 - 🎓 Pós-graduação em Inteligência Artificial e Aprendizado de Máquina (PUC Minas, em andamento)
 - 📍 Presidente Prudente – SP
 
 ### 🛠️ Ferramentas
-
-**ETL, CDC e integração**
-
-![Talend](https://img.shields.io/badge/Talend-FF6D70?style=flat&logo=talend&logoColor=white)
-![Talend TAC](https://img.shields.io/badge/Talend_Administration_Center-FF6D70?style=flat&logo=talend&logoColor=white)
-![Pentaho](https://img.shields.io/badge/Pentaho_Data_Integration-005288?style=flat)
-![APIs REST](https://img.shields.io/badge/APIs_REST-555555?style=flat)
 
 **Engenharia e processamento de dados**
 
@@ -23,6 +16,13 @@
 ![Azure Data Factory](https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 ![Unity Catalog](https://img.shields.io/badge/Unity_Catalog-FF3621?style=flat&logo=databricks&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)
+
+**ETL, CDC e integração**
+
+![Talend](https://img.shields.io/badge/Talend-FF6D70?style=flat&logo=talend&logoColor=white)
+![Talend TAC](https://img.shields.io/badge/Talend_Administration_Center-FF6D70?style=flat&logo=talend&logoColor=white)
+![Pentaho](https://img.shields.io/badge/Pentaho_Data_Integration-005288?style=flat)
+![APIs REST](https://img.shields.io/badge/APIs_REST-555555?style=flat)
 
 **Nuvem**
 
